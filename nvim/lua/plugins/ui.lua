@@ -61,15 +61,6 @@ return {
       render = "wrapped-compact",
     },
   },
-  {
-    "akinsho/bufferline.nvim",
-    -- opts = {
-    --   highlights = require("catppuccin.groups.integrations.bufferline").get({}),
-    -- },
-    -- init = function()
-    --   local bufline = require("catppuccin.groups.integrations.bufferline")
-    -- end,
-  },
   -- buffer line
   -- {
   --   "akinsho/bufferline.nvim",
@@ -88,7 +79,6 @@ return {
   --     highlights = require("catppuccin.groups.integrations.bufferline").get_theme(),
   --   },
   -- },
-  --
   -- filename
   {
     "b0o/incline.nvim",
